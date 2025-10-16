@@ -1,1 +1,0 @@
-# Thai-News-Relation-Extraction
